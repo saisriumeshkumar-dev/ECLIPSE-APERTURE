@@ -1,4 +1,4 @@
-# Eclipse Aperture (G1070)
+# Eclipse Aperture 
 
 **Eclipse Aperture** is a 2D HTML5 Canvas cosmic strategy puzzle game built with pure HTML5, CSS3, and Vanilla JavaScript. Position celestial bodies along their orbital paths, steer sunlight past cosmic obstacles through ancient Target Apertures, and align exact solar and lunar eclipse shadow patterns.
 
